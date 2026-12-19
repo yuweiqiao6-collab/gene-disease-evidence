@@ -32,7 +32,7 @@ The application uses **RAG: retrieval-augmented generation**—retrieve text fir
 
 The original workflow is optional and requires your original BM25 JSON index, local embedding/reranker weights, and a Python environment with sentence-transformers. Configure it using the [original workflow setup](docs/MODEL_SETUP.md#复用原项目检索流程). A source download does not include these private assets.
 
-An [offline ablation tool](docs/PORTFOLIO_REPORT.md#固定材料的三方法对比工具) compares keyword scoring, candidate-level fusion, and fusion with reranking on identical frozen inputs. It records rankings and timings and exports a blinded Chinese review workbook. Relevance metrics require current-task human judgments; passing software checks is not evidence of retrieval quality or full-corpus recall.
+An [offline ablation tool](docs/PORTFOLIO_REPORT.md#固定材料的三方法对比工具) compares keyword scoring, candidate-level fusion, and fusion with reranking on identical frozen inputs. It records rankings and timings and exports a blinded Chinese review workbook. Relevance metrics require current-task human judgments; passing software checks is not evidence of retrieval quality or full-corpus recall. A [public BioASQ passage-retrieval benchmark](docs/BIOASQ_EVAL.md) reports reproducible BM25 P@K/MRR/nDCG on expert-labeled data (retrieval only, not medical accuracy).
 
 ## Workflow
 

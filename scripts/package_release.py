@@ -17,7 +17,7 @@ BINARY_ASSETS={f'docs/assets/{name}.png' for name in ('home','evidence','conditi
 PUBLIC_DOCS={f'docs/{name}.md' for name in (
     'USER_GUIDE','MODEL_SETUP','FULL_LIBRARY','BASELINE_GUIDE','BATCH_SCAN_GUIDE',
     'LITERATURE_GUIDE','ARCHITECTURE','DEPLOYMENT','SHOWCASE','PORTFOLIO_REPORT',
-    'VALIDATION','GITHUB_UPLOAD')} | BINARY_ASSETS
+    'VALIDATION','GITHUB_UPLOAD','BIOASQ_EVAL')} | BINARY_ASSETS
 SECRET=re.compile(r'(?:sk-[A-Za-z0-9_-]{24,}|gh[pousr]_[A-Za-z0-9]{24,}|github_pat_[A-Za-z0-9_]{24,}|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----)')
 
 
