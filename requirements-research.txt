@@ -1,3 +1,8 @@
-# Optional research modules only; not needed by the released web workflow.
--r requirements.txt
-sentence-transformers==3.4.1
+# Optional research environment for the original candidate-only hybrid retrieval.
+# Standalone: the research worker does not import the Streamlit web application.
+# Validated on Python 3.11; see requirements-research-lock.txt for the exact snapshot.
+sentence-transformers==5.5.1
+transformers==4.57.6
+numpy==2.4.6
+# torch is supplied by the existing local model environment; validated with
+# torch==2.3.1+cu121 (PyTorch CUDA 12.1 wheel), not a plain PyPI wheel.

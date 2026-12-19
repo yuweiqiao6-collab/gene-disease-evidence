@@ -55,7 +55,7 @@ flowchart LR
 新下载者执行：
 
 ```bash
-git clone https://github.com/yuweiqiao6-collab/gene-disease-evidence-app.git
+git clone https://github.com/yuweiqiao6-collab/gene-disease-evidence.git
 cd gene-disease-evidence-app
 python3 -m venv .venv
 source .venv/bin/activate

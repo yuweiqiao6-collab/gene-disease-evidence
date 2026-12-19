@@ -53,7 +53,7 @@ The result is a set of traceable evidence candidates. Grouping identical recorde
 Development and tests use **Python 3.12 on Linux**. The commands below use a Bash shell; Windows setup has not been verified. Docker is optional and is not required for local use.
 
 ```bash
-git clone https://github.com/yuweiqiao6-collab/gene-disease-evidence-app.git
+git clone https://github.com/yuweiqiao6-collab/gene-disease-evidence.git
 cd gene-disease-evidence-app
 python3 -m venv .venv
 source .venv/bin/activate

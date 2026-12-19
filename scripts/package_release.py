@@ -9,8 +9,8 @@ from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
 DIRECTORIES={'src','scripts','tests','docs','examples','.streamlit','.github'}
-FILES={'AGENTS.md','README.md','README.zh-CN.md','LICENSE_POLICY.md','VERSION','requirements.txt','requirements-dev.txt',
-       'requirements-lock.txt','requirements-research.txt','.env.example','.gitignore','.dockerignore',
+FILES={'AGENTS.md','README.md','README.zh-CN.md','LICENSE_POLICY.md','LICENSE','VERSION','requirements.txt','requirements-dev.txt',
+       'requirements-lock.txt','requirements-research.txt','requirements-research-lock.txt','.env.example','.gitignore','.dockerignore',
        'Dockerfile','compose.yaml','pytest.ini'}
 EXTENSIONS={'.py','.md','.json','.toml','.yml','.yaml','.txt','.sh'}
 BINARY_ASSETS={f'docs/assets/{name}.png' for name in ('home','evidence','conditions','insufficient','workspace')}
